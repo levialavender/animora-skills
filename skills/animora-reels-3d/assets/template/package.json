@@ -1,0 +1,26 @@
+{
+  "name": "animora-episode-3d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animora 3D Chibi / Toy-Toon Diorama vertical anime-psychology episode (Three.js r186 + Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "preview": "node scripts/render_preview_3d.mjs",
+    "render": "remotion render src/index.ts AnimoraEpisode3D out/episode_3d_raw.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-bitrate=192k --gl=angle --concurrency=2 --browser-executable=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\""
+  },
+  "dependencies": {
+    "@react-three/fiber": "^8.17.10",
+    "@remotion/cli": "^4.0.280",
+    "@remotion/google-fonts": "^4.0.280",
+    "@remotion/three": "^4.0.280",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.280",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/three": "^0.186.0",
+    "typescript": "^5.7.2"
+  }
+}
